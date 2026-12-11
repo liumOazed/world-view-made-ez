@@ -1,337 +1,313 @@
 {
-  "retrieved": "2026-11-27T18:09:13.082Z",
+  "retrieved": "2026-12-10T23:18:14.756Z",
   "fxSource": "Frankfurter · European Central Bank reference rates",
-  "fxDate": "2026-11-27",
+  "fxDate": "2026-12-10",
   "fxCountries": {
     "Germany": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "France": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Italy": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Spain": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Netherlands": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Belgium": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Austria": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Portugal": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Finland": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Ireland": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Greece": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Slovakia": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Slovenia": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Lithuania": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Latvia": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Estonia": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Croatia": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Luxembourg": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Cyprus": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Malta": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Bulgaria": {
       "currency": "EUR",
-      "perUsd": 0.913,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 0.921,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "United Kingdom": {
       "currency": "GBP",
-      "perUsd": 0.762,
-      "move7d": -0.2,
-      "move30d": -1.5
+      "perUsd": 0.768,
+      "move7d": 0.1,
+      "move30d": -2.6
     },
     "Japan": {
       "currency": "JPY",
-      "perUsd": 159.5,
-      "move7d": -0.1,
-      "move30d": -1.1
+      "perUsd": 161.2,
+      "move7d": -0.3,
+      "move30d": -1.5
     },
     "China": {
       "currency": "CNY",
-      "perUsd": 6.654,
-      "move7d": 0.2,
-      "move30d": 0.2
+      "perUsd": 6.672,
+      "move7d": -0.1,
+      "move30d": 0
     },
     "India": {
       "currency": "INR",
-      "perUsd": 93,
-      "move7d": 0.3,
-      "move30d": 2.3
+      "perUsd": 92.78,
+      "move7d": 0.2,
+      "move30d": 1.2
     },
     "Canada": {
       "currency": "CAD",
-      "perUsd": 1.425,
-      "move7d": 0.4,
-      "move30d": -1.6
+      "perUsd": 1.431,
+      "move7d": -0.3,
+      "move30d": -0.8
     },
     "Australia": {
       "currency": "AUD",
-      "perUsd": 1.5,
-      "move7d": -0.6,
-      "move30d": -5.1
+      "perUsd": 1.519,
+      "move7d": -0.5,
+      "move30d": -4.2
     },
     "New Zealand": {
       "currency": "NZD",
-      "perUsd": 1.824,
-      "move7d": -0.4,
-      "move30d": -2.7
+      "perUsd": 1.849,
+      "move7d": -0.1,
+      "move30d": -3.4
     },
     "Switzerland": {
       "currency": "CHF",
-      "perUsd": 0.836,
-      "move7d": 0.8,
-      "move30d": -0.9
+      "perUsd": 0.859,
+      "move7d": -1.2,
+      "move30d": -3.9
     },
     "Sweden": {
       "currency": "SEK",
-      "perUsd": 10.229,
-      "move7d": -0.7,
-      "move30d": -2.9
+      "perUsd": 10.387,
+      "move7d": -0.3,
+      "move30d": -4.9
     },
     "Norway": {
       "currency": "NOK",
-      "perUsd": 9.752,
-      "move7d": -0.7,
-      "move30d": -4.7
+      "perUsd": 9.809,
+      "move7d": 0.4,
+      "move30d": -3.2
     },
     "Denmark": {
       "currency": "DKK",
-      "perUsd": 6.821,
-      "move7d": -0.3,
-      "move30d": -1.7
+      "perUsd": 6.885,
+      "move7d": 0.1,
+      "move30d": -2.7
     },
     "Poland": {
       "currency": "PLN",
-      "perUsd": 4.078,
-      "move7d": -1.4,
-      "move30d": -3.2
+      "perUsd": 4.108,
+      "move7d": -0.6,
+      "move30d": -4.2
     },
     "Czechia": {
       "currency": "CZK",
-      "perUsd": 22.301,
-      "move7d": -0.3,
-      "move30d": -2.1
+      "perUsd": 22.546,
+      "move7d": -0.4,
+      "move30d": -3.1
     },
     "Hungary": {
       "currency": "HUF",
-      "perUsd": 337.4,
-      "move7d": -0.4,
-      "move30d": -2.6
+      "perUsd": 338.7,
+      "move7d": 0.5,
+      "move30d": -3.7
     },
     "Romania": {
       "currency": "RON",
-      "perUsd": 4.877,
-      "move7d": -0.2,
-      "move30d": -1.6
+      "perUsd": 4.928,
+      "move7d": -0.1,
+      "move30d": -2.8
     },
     "Iceland": {
       "currency": "ISK",
-      "perUsd": 125.2,
-      "move7d": -0.3,
-      "move30d": -2.6
+      "perUsd": 126,
+      "move7d": 0.3,
+      "move30d": -2.7
     },
     "Turkey": {
       "currency": "TRY",
-      "perUsd": 50.787,
-      "move7d": -0.6,
-      "move30d": -1.9
+      "perUsd": 51.098,
+      "move7d": -0.4,
+      "move30d": -1.7
     },
     "Brazil": {
       "currency": "BRL",
-      "perUsd": 5.498,
-      "move7d": 7.2,
-      "move30d": -2.7
+      "perUsd": 5.712,
+      "move7d": -1.8,
+      "move30d": -2.8
     },
     "Mexico": {
       "currency": "MXN",
-      "perUsd": 19.512,
-      "move7d": -3,
-      "move30d": -4.5
+      "perUsd": 19.82,
+      "move7d": -1,
+      "move30d": -6
     },
     "South Africa": {
       "currency": "ZAR",
-      "perUsd": 17.336,
-      "move7d": -0.3,
-      "move30d": -4
+      "perUsd": 17.421,
+      "move7d": -0.2,
+      "move30d": -5.2
     },
     "South Korea": {
       "currency": "KRW",
-      "perUsd": 1334.9,
-      "move7d": -0.2,
-      "move30d": 0
+      "perUsd": 1322.2,
+      "move7d": 0.2,
+      "move30d": 1.2
     },
     "Singapore": {
       "currency": "SGD",
-      "perUsd": 1.29,
-      "move7d": 0,
-      "move30d": -0.7
+      "perUsd": 1.293,
+      "move7d": 0.1,
+      "move30d": -0.9
     },
     "Hong Kong": {
       "currency": "HKD",
-      "perUsd": 7.828,
-      "move7d": 0.2,
+      "perUsd": 7.831,
+      "move7d": 0.1,
       "move30d": 0.2
     },
     "Indonesia": {
       "currency": "IDR",
-      "perUsd": 18378,
-      "move7d": -0.6,
-      "move30d": -1.3
+      "perUsd": 18382,
+      "move7d": 0.1,
+      "move30d": -1.4
     },
     "Malaysia": {
       "currency": "MYR",
-      "perUsd": 4.123,
-      "move7d": -0.2,
-      "move30d": -1.1
+      "perUsd": 4.147,
+      "move7d": 0.5,
+      "move30d": -1.9
     },
     "Philippines": {
       "currency": "PHP",
-      "perUsd": 63.729,
-      "move7d": -0.1,
-      "move30d": 0.3
+      "perUsd": 64.055,
+      "move7d": 0,
+      "move30d": -1.3
     },
     "Thailand": {
       "currency": "THB",
-      "perUsd": 33.93,
-      "move7d": -0.1,
-      "move30d": -0.5
+      "perUsd": 33.87,
+      "move7d": 0.2,
+      "move30d": -0.8
     },
     "Israel": {
       "currency": "ILS",
-      "perUsd": 3.309,
-      "move7d": -0.6,
-      "move30d": -5.8
+      "perUsd": 3.283,
+      "move7d": -0.5,
+      "move30d": -3.4
     }
   },
   "marketsSource": "Polymarket (open live odds)",
   "marketsGlobal": [
     {
-      "title": "Fed Decision in December?",
-      "outcome": "25 bps increase",
-      "prob": 95,
-      "change24h": 1,
-      "volume24h": 3448581,
+      "title": "Fed Decision in January?",
+      "outcome": "No change",
+      "prob": 34,
+      "change24h": 4,
+      "volume24h": 2446598,
       "category": "Macro & Rates",
-      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-      "countries": [
-        "United States of America"
-      ]
-    },
-    {
-      "title": "Taipei Mayor Election Winner",
-      "outcome": "Chiang Wan-an",
-      "prob": 59,
-      "change24h": -3,
-      "volume24h": 1249004,
-      "category": "Elections",
-      "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
-      "countries": [
-        "Taiwan"
-      ]
-    },
-    {
-      "title": "Democratic Presidential Nominee 2028",
-      "outcome": "Jon Ossoff",
-      "prob": 24,
-      "change24h": 2.3,
-      "volume24h": 1113471,
-      "category": "Elections",
-      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
       "countries": [
         "United States of America"
       ]
@@ -339,9 +315,9 @@
     {
       "title": "Next French Presidential Election",
       "outcome": "Marine Le Pen",
-      "prob": 44,
+      "prob": 38,
       "change24h": 0.1,
-      "volume24h": 766357,
+      "volume24h": 1691959,
       "category": "Elections",
       "url": "https://polymarket.com/event/next-french-presidential-election",
       "countries": [
@@ -349,47 +325,33 @@
       ]
     },
     {
-      "title": "Next Prime Minister of Spain?",
-      "outcome": "Alberto Núñez Feijóo",
-      "prob": 90,
-      "change24h": -1,
-      "volume24h": 713051,
+      "title": "Democratic Presidential Nominee 2028",
+      "outcome": "Jon Ossoff",
+      "prob": 23,
+      "change24h": 0.9,
+      "volume24h": 762104,
       "category": "Elections",
-      "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
       "countries": [
-        "Spain"
+        "United States of America"
       ]
     },
     {
-      "title": "Prime Minister of Israel after the next election?",
-      "outcome": "Gadi Eizenkot",
-      "prob": 78,
-      "change24h": 0.7,
-      "volume24h": 506165,
+      "title": "Presidential Election Winner 2028",
+      "outcome": "Jon Ossoff",
+      "prob": 17,
+      "change24h": 0.4,
+      "volume24h": 680119,
       "category": "Elections",
-      "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "countries": [
-        "Israel"
-      ]
-    },
-    {
-      "title": "Next Prime Minister of Sweden",
-      "outcome": "Ulf Kristersson",
-      "prob": 84,
-      "change24h": -3.6,
-      "volume24h": 259693,
-      "category": "Elections",
-      "url": "https://polymarket.com/event/next-prime-minister-of-sweden",
-      "countries": [
-        "Sweden"
-      ]
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "countries": []
     },
     {
       "title": "Israel x Iran ceasefire continues through...?",
-      "outcome": "November 30",
-      "prob": 95,
-      "change24h": 0.5,
-      "volume24h": 234521,
+      "outcome": "December 21",
+      "prob": 93,
+      "change24h": -1,
+      "volume24h": 567723,
       "category": "Geopolitics",
       "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
       "countries": [
@@ -398,11 +360,33 @@
       ]
     },
     {
+      "title": "Next General Secretary of the Chinese Communist Party?",
+      "outcome": "Xi Jinping",
+      "prob": 87,
+      "change24h": -2,
+      "volume24h": 506248,
+      "category": "Policy",
+      "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
+      "countries": [
+        "China"
+      ]
+    },
+    {
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "outcome": "December 31, 2026",
+      "prob": 7,
+      "change24h": -2.5,
+      "volume24h": 455777,
+      "category": "Policy",
+      "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "countries": []
+    },
+    {
       "title": "Republican Presidential Nominee 2028",
       "outcome": "J.D. Vance",
-      "prob": 32,
-      "change24h": -1,
-      "volume24h": 231643,
+      "prob": 34,
+      "change24h": -0.1,
+      "volume24h": 313875,
       "category": "Elections",
       "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
       "countries": [
@@ -410,50 +394,67 @@
       ]
     },
     {
-      "title": "2026 Taipei Mayoral Election: Margin of Victory",
-      "outcome": "Chiang Wan-an <4%",
-      "prob": 25,
-      "change24h": null,
-      "volume24h": 221483,
-      "category": "Elections",
-      "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "outcome": "December 31",
+      "prob": 92,
+      "change24h": 0.1,
+      "volume24h": 217351,
+      "category": "Geopolitics",
+      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
       "countries": [
-        "Taiwan"
+        "United States of America",
+        "Iran"
       ]
     },
     {
-      "title": "What technical failure caused the FAA's nationwide ground stop?",
-      "outcome": "Software or configuration error",
-      "prob": 22,
-      "change24h": -63.3,
-      "volume24h": 215366,
-      "category": "Policy",
-      "url": "https://polymarket.com/event/what-technical-failure-caused-the-faas-nationwide-ground-stop",
-      "countries": []
+      "title": "Will the U.S. invade Iran before 2027?",
+      "outcome": null,
+      "prob": 3,
+      "change24h": -0.4,
+      "volume24h": 212154,
+      "category": "Geopolitics",
+      "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+      "countries": [
+        "United States of America",
+        "Iran"
+      ]
     },
     {
-      "title": "New Taipei Mayor Election Winner",
-      "outcome": "Su Chiao-hui",
-      "prob": 61,
-      "change24h": -3,
-      "volume24h": 207387,
+      "title": "Next Prime Minister of Serbia?",
+      "outcome": "Dejan Šoškić",
+      "prob": 40,
+      "change24h": -3.8,
+      "volume24h": 190593,
       "category": "Elections",
-      "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
+      "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
       "countries": [
-        "Taiwan"
+        "Serbia"
+      ]
+    },
+    {
+      "title": "US announces end of Iranian blockade by...?",
+      "outcome": "December 31",
+      "prob": 5,
+      "change24h": -2,
+      "volume24h": 187327,
+      "category": "Geopolitics",
+      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+      "countries": [
+        "United States of America",
+        "Iran"
       ]
     }
   ],
   "marketsByCountry": {
     "United States of America": [
       {
-        "title": "Fed Decision in December?",
-        "outcome": "25 bps increase",
-        "prob": 95,
-        "change24h": 1,
-        "volume24h": 3448581,
+        "title": "Fed Decision in January?",
+        "outcome": "No change",
+        "prob": 34,
+        "change24h": 4,
+        "volume24h": 2446598,
         "category": "Macro & Rates",
-        "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+        "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
         "countries": [
           "United States of America"
         ]
@@ -461,9 +462,9 @@
       {
         "title": "Democratic Presidential Nominee 2028",
         "outcome": "Jon Ossoff",
-        "prob": 24,
-        "change24h": 2.3,
-        "volume24h": 1113471,
+        "prob": 23,
+        "change24h": 0.9,
+        "volume24h": 762104,
         "category": "Elections",
         "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
         "countries": [
@@ -473,9 +474,9 @@
       {
         "title": "Republican Presidential Nominee 2028",
         "outcome": "J.D. Vance",
-        "prob": 32,
-        "change24h": -1,
-        "volume24h": 231643,
+        "prob": 34,
+        "change24h": -0.1,
+        "volume24h": 313875,
         "category": "Elections",
         "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
         "countries": [
@@ -483,219 +484,11 @@
         ]
       },
       {
-        "title": "Fed Decision in January?",
-        "outcome": "No change",
-        "prob": 42,
-        "change24h": -1.5,
-        "volume24h": 100590,
-        "category": "Macro & Rates",
-        "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-        "countries": [
-          "United States of America"
-        ]
-      },
-      {
-        "title": "US announces end of Iranian blockade by...?",
-        "outcome": "December 15",
-        "prob": 9,
-        "change24h": null,
-        "volume24h": 87386,
-        "category": "Geopolitics",
-        "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-        "countries": [
-          "United States of America",
-          "Iran"
-        ]
-      }
-    ],
-    "Taiwan": [
-      {
-        "title": "Taipei Mayor Election Winner",
-        "outcome": "Chiang Wan-an",
-        "prob": 59,
-        "change24h": -3,
-        "volume24h": 1249004,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
-        "countries": [
-          "Taiwan"
-        ]
-      },
-      {
-        "title": "2026 Taipei Mayoral Election: Margin of Victory",
-        "outcome": "Chiang Wan-an <4%",
-        "prob": 25,
-        "change24h": null,
-        "volume24h": 221483,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/2026-taipei-mayoral-election-margin-of-victory-20261103233704870",
-        "countries": [
-          "Taiwan"
-        ]
-      },
-      {
-        "title": "New Taipei Mayor Election Winner",
-        "outcome": "Su Chiao-hui",
-        "prob": 61,
-        "change24h": -3,
-        "volume24h": 207387,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
-        "countries": [
-          "Taiwan"
-        ]
-      }
-    ],
-    "France": [
-      {
-        "title": "Next French Presidential Election",
-        "outcome": "Marine Le Pen",
-        "prob": 44,
-        "change24h": 0.1,
-        "volume24h": 766357,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/next-french-presidential-election",
-        "countries": [
-          "France"
-        ]
-      }
-    ],
-    "Spain": [
-      {
-        "title": "Next Prime Minister of Spain?",
-        "outcome": "Alberto Núñez Feijóo",
-        "prob": 90,
-        "change24h": -1,
-        "volume24h": 713051,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
-        "countries": [
-          "Spain"
-        ]
-      },
-      {
-        "title": "Spain General Election Winner",
-        "outcome": "PP",
-        "prob": 74,
-        "change24h": -1,
-        "volume24h": 175038,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/spain-general-election-winner",
-        "countries": [
-          "Spain"
-        ]
-      }
-    ],
-    "Israel": [
-      {
-        "title": "Prime Minister of Israel after the next election?",
-        "outcome": "Gadi Eizenkot",
-        "prob": 78,
-        "change24h": 0.7,
-        "volume24h": 506165,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-        "countries": [
-          "Israel"
-        ]
-      },
-      {
-        "title": "Israel x Iran ceasefire continues through...?",
-        "outcome": "November 30",
-        "prob": 95,
-        "change24h": 0.5,
-        "volume24h": 234521,
-        "category": "Geopolitics",
-        "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-        "countries": [
-          "Israel",
-          "Iran"
-        ]
-      },
-      {
-        "title": "Netanyahu out by...?",
-        "outcome": "December 31",
-        "prob": 72,
-        "change24h": -13,
-        "volume24h": 48684,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/netanyahu-out-before-2027",
-        "countries": [
-          "Israel"
-        ]
-      }
-    ],
-    "Sweden": [
-      {
-        "title": "Next Prime Minister of Sweden",
-        "outcome": "Ulf Kristersson",
-        "prob": 84,
-        "change24h": -3.6,
-        "volume24h": 259693,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/next-prime-minister-of-sweden",
-        "countries": [
-          "Sweden"
-        ]
-      },
-      {
-        "title": "Which coalition will form the next Swedish government?",
-        "outcome": "M + KD + L + C",
-        "prob": 77,
-        "change24h": -4.8,
-        "volume24h": 53173,
-        "category": "Policy",
-        "url": "https://polymarket.com/event/which-coalition-will-form-the-next-swedish-government",
-        "countries": [
-          "Sweden"
-        ]
-      }
-    ],
-    "Iran": [
-      {
-        "title": "Israel x Iran ceasefire continues through...?",
-        "outcome": "November 30",
-        "prob": 95,
-        "change24h": 0.5,
-        "volume24h": 234521,
-        "category": "Geopolitics",
-        "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-        "countries": [
-          "Israel",
-          "Iran"
-        ]
-      },
-      {
-        "title": "Iran leadership change by...?",
-        "outcome": "December 31, 2026",
-        "prob": 6,
-        "change24h": -1,
-        "volume24h": 88681,
-        "category": "Policy",
-        "url": "https://polymarket.com/event/iran-leadership-change-by",
-        "countries": [
-          "Iran"
-        ]
-      },
-      {
-        "title": "US announces end of Iranian blockade by...?",
-        "outcome": "December 15",
-        "prob": 9,
-        "change24h": null,
-        "volume24h": 87386,
-        "category": "Geopolitics",
-        "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-        "countries": [
-          "United States of America",
-          "Iran"
-        ]
-      },
-      {
         "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-        "outcome": "November 30",
-        "prob": 76,
-        "change24h": 3.5,
-        "volume24h": 72059,
+        "outcome": "December 31",
+        "prob": 92,
+        "change24h": 0.1,
+        "volume24h": 217351,
         "category": "Geopolitics",
         "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
         "countries": [
@@ -704,51 +497,159 @@
         ]
       },
       {
-        "title": "Will the Iranian regime fall before 2027?",
+        "title": "Will the U.S. invade Iran before 2027?",
         "outcome": null,
-        "prob": 2,
-        "change24h": -0.5,
-        "volume24h": 71905,
+        "prob": 3,
+        "change24h": -0.4,
+        "volume24h": 212154,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+        "countries": [
+          "United States of America",
+          "Iran"
+        ]
+      }
+    ],
+    "France": [
+      {
+        "title": "Next French Presidential Election",
+        "outcome": "Marine Le Pen",
+        "prob": 38,
+        "change24h": 0.1,
+        "volume24h": 1691959,
+        "category": "Elections",
+        "url": "https://polymarket.com/event/next-french-presidential-election",
+        "countries": [
+          "France"
+        ]
+      }
+    ],
+    "Israel": [
+      {
+        "title": "Israel x Iran ceasefire continues through...?",
+        "outcome": "December 21",
+        "prob": 93,
+        "change24h": -1,
+        "volume24h": 567723,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+        "countries": [
+          "Israel",
+          "Iran"
+        ]
+      },
+      {
+        "title": "Which parties will be in the next Israeli government?",
+        "outcome": "Together",
+        "prob": 97,
+        "change24h": 4.2,
+        "volume24h": 63995,
+        "category": "Elections",
+        "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
+        "countries": [
+          "Israel"
+        ]
+      }
+    ],
+    "Iran": [
+      {
+        "title": "Israel x Iran ceasefire continues through...?",
+        "outcome": "December 21",
+        "prob": 93,
+        "change24h": -1,
+        "volume24h": 567723,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+        "countries": [
+          "Israel",
+          "Iran"
+        ]
+      },
+      {
+        "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+        "outcome": "December 31",
+        "prob": 92,
+        "change24h": 0.1,
+        "volume24h": 217351,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+        "countries": [
+          "United States of America",
+          "Iran"
+        ]
+      },
+      {
+        "title": "Will the U.S. invade Iran before 2027?",
+        "outcome": null,
+        "prob": 3,
+        "change24h": -0.4,
+        "volume24h": 212154,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
+        "countries": [
+          "United States of America",
+          "Iran"
+        ]
+      },
+      {
+        "title": "US announces end of Iranian blockade by...?",
+        "outcome": "December 31",
+        "prob": 5,
+        "change24h": -2,
+        "volume24h": 187327,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+        "countries": [
+          "United States of America",
+          "Iran"
+        ]
+      },
+      {
+        "title": "Will the Iranian regime fall by June 30, 2027?",
+        "outcome": null,
+        "prob": 11,
+        "change24h": -2,
+        "volume24h": 109855,
         "category": "Policy",
-        "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026",
+        "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-june-30-2027",
         "countries": [
           "Iran"
         ]
       }
     ],
-    "Venezuela": [
+    "China": [
       {
-        "title": "Venezuela leader end of 2026?",
-        "outcome": "Nicolás Maduro",
-        "prob": 90,
-        "change24h": -0.5,
-        "volume24h": 90281,
+        "title": "Next General Secretary of the Chinese Communist Party?",
+        "outcome": "Xi Jinping",
+        "prob": 87,
+        "change24h": -2,
+        "volume24h": 506248,
         "category": "Policy",
-        "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+        "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "countries": [
-          "Venezuela"
+          "China"
+        ]
+      },
+      {
+        "title": "China Annual Inflation 2026",
+        "outcome": "0.6 – 1.0%",
+        "prob": 50,
+        "change24h": -15.5,
+        "volume24h": 49408,
+        "category": "Macro & Rates",
+        "url": "https://polymarket.com/event/china-annual-inflation-2026",
+        "countries": [
+          "China"
         ]
       }
     ],
     "Serbia": [
       {
-        "title": "Next Serbia Presidential Election Winner",
-        "outcome": "Radomir Saičić",
-        "prob": 97,
-        "change24h": 2.2,
-        "volume24h": 77704,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/next-serbia-presidential-election-winner-20260629192336823",
-        "countries": [
-          "Serbia"
-        ]
-      },
-      {
         "title": "Next Prime Minister of Serbia?",
         "outcome": "Dejan Šoškić",
-        "prob": 46,
-        "change24h": -15.6,
-        "volume24h": 66659,
+        "prob": 40,
+        "change24h": -3.8,
+        "volume24h": 190593,
         "category": "Elections",
         "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
         "countries": [
@@ -756,44 +657,84 @@
         ]
       }
     ],
-    "New Zealand": [
+    "Venezuela": [
       {
-        "title": "Next Prime Minister of New Zealand?",
-        "outcome": "Christopher Luxon",
-        "prob": 81,
-        "change24h": 1.5,
-        "volume24h": 55986,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/next-prime-minister-of-new-zealand-174",
+        "title": "Venezuela leader end of 2026?",
+        "outcome": "Nicolás Maduro",
+        "prob": 96,
+        "change24h": 2.8,
+        "volume24h": 167347,
+        "category": "Policy",
+        "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
         "countries": [
-          "New Zealand"
+          "Venezuela"
         ]
       }
     ],
     "Russia": [
       {
+        "title": "Putin out as President of Russia by...?",
+        "outcome": "March 31, 2027",
+        "prob": 5,
+        "change24h": null,
+        "volume24h": 144156,
+        "category": "Elections",
+        "url": "https://polymarket.com/event/putin-out-before-2027",
+        "countries": [
+          "Russia"
+        ]
+      },
+      {
+        "title": "Russia military action against EU country by...?",
+        "outcome": "December 31, 2026",
+        "prob": 6,
+        "change24h": -1.6,
+        "volume24h": 59090,
+        "category": "Geopolitics",
+        "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+        "countries": [
+          "Russia"
+        ]
+      },
+      {
         "title": "Russia x Ukraine ceasefire agreement by...?",
         "outcome": "December 31",
-        "prob": 8,
+        "prob": 5,
         "change24h": -1,
-        "volume24h": 48945,
+        "volume24h": 58585,
         "category": "Geopolitics",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
         "countries": [
           "Russia",
           "Ukraine"
         ]
-      },
+      }
+    ],
+    "United Kingdom": [
       {
-        "title": "Putin out as President of Russia by...?",
-        "outcome": "March 31, 2027",
-        "prob": 6,
-        "change24h": null,
-        "volume24h": 40944,
-        "category": "Elections",
-        "url": "https://polymarket.com/event/putin-out-before-2027",
+        "title": "Bank of England decision in December?",
+        "outcome": "No change",
+        "prob": 20,
+        "change24h": 15.8,
+        "volume24h": 77336,
+        "category": "Macro & Rates",
+        "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
         "countries": [
-          "Russia"
+          "United Kingdom"
+        ]
+      }
+    ],
+    "Spain": [
+      {
+        "title": "Next Prime Minister of Spain?",
+        "outcome": "Alberto Núñez Feijóo",
+        "prob": 97,
+        "change24h": 0.6,
+        "volume24h": 71800,
+        "category": "Elections",
+        "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
+        "countries": [
+          "Spain"
         ]
       }
     ],
@@ -801,9 +742,9 @@
       {
         "title": "Russia x Ukraine ceasefire agreement by...?",
         "outcome": "December 31",
-        "prob": 8,
+        "prob": 5,
         "change24h": -1,
-        "volume24h": 48945,
+        "volume24h": 58585,
         "category": "Geopolitics",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
         "countries": [
@@ -816,13 +757,27 @@
       {
         "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
         "outcome": "0%",
-        "prob": 9,
-        "change24h": 0.4,
-        "volume24h": 44753,
+        "prob": 6,
+        "change24h": 0.7,
+        "volume24h": 37058,
         "category": "Macro & Rates",
         "url": "https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum",
         "countries": [
           "Canada"
+        ]
+      }
+    ],
+    "Indonesia": [
+      {
+        "title": "Next Vice President of Indonesia?",
+        "outcome": "Sugiono",
+        "prob": 78,
+        "change24h": -12.5,
+        "volume24h": 25354,
+        "category": "Elections",
+        "url": "https://polymarket.com/event/next-vice-president-of-indonesia",
+        "countries": [
+          "Indonesia"
         ]
       }
     ]
